@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Simple Symptom Tracker"
+description = "An offline-first personal tracker for organizing collections of symptoms, moods, emotions, and other items; logging timestamped 0–100 ratings; viewing trends; and importing or exporting local JSON data."
+version = "1.0.0"
+id = "artifacts/simple-symptom-tracker"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23831
+
+[services.development]
+run = "pnpm --filter @workspace/simple-symptom-tracker run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/simple-symptom-tracker", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/simple-symptom-tracker/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23831"
+BASE_PATH = "/"
