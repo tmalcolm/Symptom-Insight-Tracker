@@ -1,4 +1,4 @@
-const CACHE_NAME = 'simple-symptom-tracker-v1';
+const CACHE_NAME = 'simple-symptom-tracker-v2';
 const APP_SHELL = ['/', '/manifest.webmanifest', '/favicon.svg'];
 
 self.addEventListener('install', (event) => {
@@ -25,7 +25,8 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   const request = event.request;
-  if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
+  const url = new URL(request.url);
+  if (request.method !== 'GET' || url.origin !== self.location.origin) return;
 
   if (request.mode === 'navigate') {
     event.respondWith(
@@ -41,6 +42,19 @@ self.addEventListener('fetch', (event) => {
     );
     return;
   }
+
+  // Vite's development modules have stable URLs and must never be cached.
+  if (
+    url.pathname.includes('/@vite/') ||
+    url.pathname.includes('/@react-refresh') ||
+    url.pathname.includes('/node_modules/.vite/') ||
+    /\/src\/.*\.(tsx?|jsx?)$/.test(url.pathname)
+  ) {
+    return;
+  }
+
+  // Production bundles use content-hashed filenames, so cache-first is safe.
+  if (!url.pathname.includes('/assets/')) return;
 
   event.respondWith(
     caches.match(request).then(

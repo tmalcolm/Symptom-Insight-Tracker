@@ -23,9 +23,31 @@
     <div id="root"></div>
     <script>
       if ('serviceWorker' in navigator && window.isSecureContext) {
-        window.addEventListener('load', () => {
-          navigator.serviceWorker.register('/sw.js').catch(() => {});
-        });
+        const isDevelopment = Array.from(document.scripts).some((script) =>
+          script.src.includes('/@vite/client'),
+        );
+        if (isDevelopment) {
+          navigator.serviceWorker.getRegistrations().then(async (registrations) => {
+            const appRegistrations = registrations.filter((registration) =>
+              [registration.active, registration.waiting, registration.installing]
+                .filter(Boolean)
+                .some((worker) => worker.scriptURL.endsWith('/sw.js')),
+            );
+            if (!appRegistrations.length) return;
+            await Promise.all(appRegistrations.map((registration) => registration.unregister()));
+            const cacheNames = await caches.keys();
+            await Promise.all(
+              cacheNames
+                .filter((name) => name.startsWith('simple-symptom-tracker-'))
+                .map((name) => caches.delete(name)),
+            );
+            if (navigator.serviceWorker.controller) window.location.reload();
+          }).catch(() => {});
+        } else {
+          window.addEventListener('load', () => {
+            navigator.serviceWorker.register('/sw.js').catch(() => {});
+          });
+        }
       }
     </script>
     <script type="module" src="/src/main.tsx"></script>

@@ -1,0 +1,1 @@
+- [Service worker and Vite development](service-worker-vite-dev.md) — never cache Vite's stable development module URLs; unregister stale app workers in dev and reserve caching for hashed production assets.
