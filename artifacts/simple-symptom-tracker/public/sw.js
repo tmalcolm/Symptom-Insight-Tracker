@@ -1,5 +1,12 @@
 const CACHE_NAME = 'simple-symptom-tracker-v2';
-const APP_SHELL = ['/', '/manifest.webmanifest', '/favicon.svg'];
+const appRoot = new URL(self.registration.scope).pathname.endsWith('/')
+  ? new URL(self.registration.scope).pathname
+  : `${new URL(self.registration.scope).pathname}/`;
+const APP_SHELL = [
+  appRoot,
+  `${appRoot}manifest.webmanifest`,
+  `${appRoot}favicon.svg`,
+];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -34,11 +41,11 @@ self.addEventListener('fetch', (event) => {
         .then((response) => {
           if (response.ok) {
             const copy = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put('/', copy));
+            caches.open(CACHE_NAME).then((cache) => cache.put(appRoot, copy));
           }
           return response;
         })
-        .catch(async () => (await caches.match('/')) || Response.error()),
+        .catch(async () => (await caches.match(appRoot)) || Response.error()),
     );
     return;
   }

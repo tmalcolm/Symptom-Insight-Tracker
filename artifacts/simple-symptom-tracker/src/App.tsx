@@ -313,7 +313,10 @@ function HistoryChart({ points, range }: { points: ChartPoint[]; range: Range })
 }
 
 const queryClient = new QueryClient();
+const routerBase = import.meta.env.BASE_URL.startsWith('./')
+  ? window.location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '')
+  : import.meta.env.BASE_URL.replace(/\/$/, '');
 function Root() {
-  return <QueryClientProvider client={queryClient}><TooltipProvider><WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}><Switch><Route path="/" component={App} /><Route><App /></Route></Switch></WouterRouter><Toaster /></TooltipProvider></QueryClientProvider>;
+  return <QueryClientProvider client={queryClient}><TooltipProvider><WouterRouter base={routerBase}><Switch><Route path="/" component={App} /><Route><App /></Route></Switch></WouterRouter><Toaster /></TooltipProvider></QueryClientProvider>;
 }
 export default Root;

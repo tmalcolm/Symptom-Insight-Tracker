@@ -13,8 +13,8 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Simple Symptom Tracker" />
     <meta name="twitter:description" content="A private, offline-first place to track symptoms, moods, and personal patterns over time." />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -45,7 +45,7 @@
           }).catch(() => {});
         } else {
           window.addEventListener('load', () => {
-            navigator.serviceWorker.register('/sw.js').catch(() => {});
+            navigator.serviceWorker.register(new URL('./sw.js', document.baseURI)).catch(() => {});
           });
         }
       }

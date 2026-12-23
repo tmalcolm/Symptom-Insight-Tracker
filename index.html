@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>Simple Symptom Tracker</title>
+    <meta name="description" content="A private, offline-first place to track symptoms, moods, and personal patterns over time." />
+    <meta name="theme-color" content="#f5f4ee" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta property="og:title" content="Simple Symptom Tracker" />
+    <meta property="og:description" content="A private, offline-first place to track symptoms, moods, and personal patterns over time." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Simple Symptom Tracker" />
+    <meta name="twitter:description" content="A private, offline-first place to track symptoms, moods, and personal patterns over time." />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="./assets/index-CG5dQxy8.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CrjvQ0DE.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator && window.isSecureContext) {
+        const isDevelopment = Array.from(document.scripts).some((script) =>
+          script.src.includes('/@vite/client'),
+        );
+        if (isDevelopment) {
+          navigator.serviceWorker.getRegistrations().then(async (registrations) => {
+            const appRegistrations = registrations.filter((registration) =>
+              [registration.active, registration.waiting, registration.installing]
+                .filter(Boolean)
+                .some((worker) => worker.scriptURL.endsWith('/sw.js')),
+            );
+            if (!appRegistrations.length) return;
+            await Promise.all(appRegistrations.map((registration) => registration.unregister()));
+            const cacheNames = await caches.keys();
+            await Promise.all(
+              cacheNames
+                .filter((name) => name.startsWith('simple-symptom-tracker-'))
+                .map((name) => caches.delete(name)),
+            );
+            if (navigator.serviceWorker.controller) window.location.reload();
+          }).catch(() => {});
+        } else {
+          window.addEventListener('load', () => {
+            navigator.serviceWorker.register(new URL('./sw.js', document.baseURI)).catch(() => {});
+          });
+        }
+      }
+    </script>
+  </body>
+</html>
