@@ -1,0 +1,187 @@
+.rose-clay-scope {
+  --background: 24 34% 95%;
+  --foreground: 350 22% 20%;
+  --card: 25 45% 99%;
+  --card-foreground: 350 22% 20%;
+  --card-border: 18 21% 85%;
+  --border: 18 21% 85%;
+  --input: 18 19% 78%;
+  --primary: 350 33% 35%;
+  --primary-foreground: 24 45% 98%;
+  --secondary: 19 31% 89%;
+  --secondary-foreground: 350 22% 24%;
+  --muted: 21 27% 91%;
+  --muted-foreground: 350 12% 40%;
+  --accent: 14 45% 69%;
+  --accent-foreground: 350 22% 20%;
+  --destructive: 5 57% 42%;
+  --destructive-foreground: 24 45% 98%;
+  --popover: 25 45% 99%;
+  --popover-foreground: 350 22% 20%;
+  --popover-border: 18 21% 85%;
+  --ring: 350 33% 35%;
+  --chart-1: 350 33% 35%;
+  --chart-2: 14 48% 57%;
+  --chart-3: 27 44% 52%;
+  --chart-4: 6 28% 54%;
+  --chart-5: 330 22% 54%;
+  --sidebar: 25 45% 99%;
+  --sidebar-foreground: 350 22% 20%;
+  --sidebar-border: 18 21% 85%;
+  --sidebar-primary: 350 33% 35%;
+  --sidebar-primary-foreground: 24 45% 98%;
+  --sidebar-accent: 21 27% 91%;
+  --sidebar-accent-foreground: 350 22% 20%;
+  --sidebar-ring: 350 33% 35%;
+}
+
+.rose-clay-scope .app-shell {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.rose-clay-scope .topbar {
+  background: hsl(25 45% 99% / 0.92);
+}
+
+.rose-clay-scope .brand-mark {
+  color: hsl(24 45% 98%);
+}
+
+.rose-clay-scope .log-panel .panel-title-row > svg {
+  color: hsl(14 43% 55%) !important;
+}
+
+.rose-clay-scope .local-card,
+.rose-clay-scope .item-symbol,
+.rose-clay-scope .empty-mark {
+  background: hsl(14 40% 91%);
+  color: hsl(var(--primary));
+}
+
+.rose-clay-scope .local-card {
+  color: hsl(350 29% 31%);
+}
+
+.rose-clay-scope .local-card p {
+  color: hsl(350 15% 39%);
+}
+
+.rose-clay-scope .field label {
+  color: hsl(350 17% 32%);
+}
+
+.rose-clay-scope .control {
+  background: hsl(25 45% 99%);
+}
+
+.rose-clay-scope .control::placeholder {
+  color: hsl(350 9% 49%);
+}
+
+.rose-clay-scope .primary-btn:hover {
+  background: hsl(350 36% 29%);
+}
+
+.rose-clay-scope .quiet-btn:hover {
+  background: hsl(19 29% 85%);
+}
+
+.rose-clay-scope .danger-btn {
+  background: hsl(8 49% 92%);
+  color: hsl(5 57% 35%);
+}
+
+.rose-clay-scope .danger-btn:hover,
+.rose-clay-scope .delete-tool:hover {
+  background: hsl(8 49% 87%);
+  color: hsl(5 57% 31%);
+}
+
+.rose-clay-scope .item-row.selected {
+  border-color: hsl(14 39% 62%);
+  box-shadow: 0 0 0 2px hsl(14 42% 65% / 0.16);
+  background: hsl(25 45% 99%);
+}
+
+.rose-clay-scope .range-tabs {
+  background: hsl(20 31% 91%);
+}
+
+.rose-clay-scope .range-tabs button[aria-pressed="true"] {
+  color: hsl(var(--primary));
+}
+
+.rose-clay-scope .chart-grid {
+  stroke: hsl(18 19% 87%);
+}
+
+.rose-clay-scope .chart-label {
+  fill: hsl(350 11% 43%);
+}
+
+.rose-clay-scope .chart-bar {
+  stroke: hsl(14 48% 54%);
+}
+
+.rose-clay-scope .chart-dot,
+.rose-clay-scope .legend-mark {
+  fill: hsl(350 36% 34%);
+  background: hsl(350 36% 34%);
+}
+
+.rose-clay-scope .legend > span[style] {
+  border-left-color: hsl(14 48% 54%) !important;
+}
+
+.rose-clay-scope .chart-dot {
+  stroke: hsl(25 45% 99%);
+}
+
+.rose-clay-scope .chart-tooltip {
+  fill: hsl(350 30% 24%);
+}
+
+.rose-clay-scope .empty-state {
+  border-color: hsl(18 21% 81%);
+  background: hsl(23 36% 96%);
+}
+
+.rose-clay-scope .footer-note {
+  color: hsl(350 10% 45%);
+}
+
+.rose-clay-scope .toast {
+  background: hsl(350 30% 27%);
+  color: hsl(24 45% 98%);
+}
+
+.rose-clay-scope .overlay {
+  background: hsl(350 24% 19% / 0.34);
+}
+
+.rose-clay-scope .entry-line strong {
+  color: hsl(var(--primary));
+}
+
+.rose-clay-scope .icon-button:focus-visible,
+.rose-clay-scope .collection-row:focus-visible,
+.rose-clay-scope .item-row:focus-visible,
+.rose-clay-scope .range-tabs button:focus-visible,
+.rose-clay-scope .text-tool:focus-visible,
+.rose-clay-scope .side-action:focus-visible {
+  outline-color: hsl(14 45% 54%);
+}
+
+.rose-clay-scope .input-wrap [role="listbox"] {
+  background: hsl(25 45% 99%) !important;
+  border-color: hsl(18 21% 85%) !important;
+}
+
+.rose-clay-scope .input-wrap [role="option"] {
+  color: hsl(350 29% 31%) !important;
+}
+
+.rose-clay-scope .input-wrap [role="option"] span {
+  color: hsl(350 11% 43%) !important;
+}

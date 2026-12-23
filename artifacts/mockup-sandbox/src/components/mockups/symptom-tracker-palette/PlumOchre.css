@@ -1,0 +1,173 @@
+.plum-ochre-palette {
+  --background: 34 39% 94%;
+  --foreground: 276 24% 21%;
+  --card: 36 43% 98%;
+  --card-foreground: 276 24% 21%;
+  --card-border: 34 25% 83%;
+  --border: 34 25% 83%;
+  --input: 34 22% 76%;
+  --primary: 279 32% 34%;
+  --primary-foreground: 38 48% 97%;
+  --secondary: 38 45% 86%;
+  --secondary-foreground: 276 23% 25%;
+  --muted: 37 32% 89%;
+  --muted-foreground: 276 12% 43%;
+  --accent: 39 66% 61%;
+  --accent-foreground: 276 24% 21%;
+  --destructive: 5 54% 43%;
+  --destructive-foreground: 0 0% 100%;
+  --popover: 36 43% 98%;
+  --popover-foreground: 276 24% 21%;
+  --popover-border: 34 25% 83%;
+  --ring: 279 32% 34%;
+  --chart-1: 279 32% 34%;
+  --chart-2: 39 66% 48%;
+  --chart-3: 11 43% 57%;
+  --chart-4: 194 25% 48%;
+  --chart-5: 320 19% 52%;
+  --sidebar: 36 43% 98%;
+  --sidebar-foreground: 276 24% 21%;
+  --sidebar-border: 34 25% 83%;
+  --sidebar-primary: 279 32% 34%;
+  --sidebar-primary-foreground: 38 48% 97%;
+  --sidebar-accent: 37 32% 89%;
+  --sidebar-accent-foreground: 276 23% 25%;
+  min-height: 100dvh;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.plum-ochre-palette .topbar {
+  background: rgb(249 246 238 / 91%);
+}
+
+.plum-ochre-palette .brand-mark {
+  color: #fbf6e9;
+}
+
+.plum-ochre-palette .local-card {
+  background: #eee2c9;
+  color: #533d54;
+}
+
+.plum-ochre-palette .local-card p {
+  color: #69566a;
+}
+
+.plum-ochre-palette .field label {
+  color: #554958;
+}
+
+.plum-ochre-palette .control {
+  background: #fffdf8;
+}
+
+.plum-ochre-palette .control::placeholder {
+  color: #887d82;
+}
+
+.plum-ochre-palette .primary-btn:hover {
+  background: #593d60;
+}
+
+.plum-ochre-palette .quiet-btn:hover {
+  background: #e7ddcd;
+}
+
+.plum-ochre-palette .danger-btn {
+  background: #f3e3db;
+  color: #873d36;
+}
+
+.plum-ochre-palette .danger-btn:hover {
+  background: #ecd2c7;
+}
+
+.plum-ochre-palette .delete-tool:hover {
+  color: #873d36;
+  background: #f3e3db;
+}
+
+.plum-ochre-palette .item-row.selected {
+  border-color: #987342;
+  box-shadow: 0 0 0 2px rgb(172 129 58 / 15%);
+  background: #fffdf8;
+}
+
+.plum-ochre-palette .item-symbol,
+.plum-ochre-palette .empty-mark {
+  background: #eee2cf;
+  color: hsl(var(--primary));
+}
+
+.plum-ochre-palette .row-more {
+  color: #81727d;
+}
+
+.plum-ochre-palette .range-tabs {
+  background: #eee6d7;
+}
+
+.plum-ochre-palette .range-tabs button[aria-pressed="true"] {
+  color: hsl(var(--primary));
+}
+
+.plum-ochre-palette .chart-grid {
+  stroke: #e7decd;
+}
+
+.plum-ochre-palette .chart-label {
+  fill: #756b76;
+}
+
+.plum-ochre-palette .chart-bar {
+  stroke: #bd8b3d;
+}
+
+.plum-ochre-palette .chart-dot {
+  fill: #68466f;
+  stroke: #fffaf0;
+}
+
+.plum-ochre-palette .chart-tooltip {
+  fill: #49374e;
+}
+
+.plum-ochre-palette .legend-mark {
+  background: #68466f;
+}
+
+.plum-ochre-palette .history-foot [style*="border-left"] {
+  border-left-color: #bd8b3d !important;
+}
+
+.plum-ochre-palette .empty-state {
+  border-color: #d8c8a9;
+  background: #f6f0e3;
+}
+
+.plum-ochre-palette .footer-note {
+  color: #766c77;
+}
+
+.plum-ochre-palette .toast {
+  background: #503b56;
+  color: #fbf5e9;
+}
+
+.plum-ochre-palette .overlay {
+  background: rgb(49 35 51 / 36%);
+}
+
+.plum-ochre-palette [role="listbox"] {
+  background: #fffdf8 !important;
+  border-color: #d7c9b0 !important;
+}
+
+.plum-ochre-palette [role="option"] {
+  color: #533d54 !important;
+}
+
+.plum-ochre-palette [role="option"] span {
+  color: #756b76 !important;
+}

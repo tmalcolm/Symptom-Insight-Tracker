@@ -1,0 +1,187 @@
+.palette-blue-teal {
+  --background: 195 35% 95%;
+  --foreground: 207 34% 20%;
+  --card: 195 42% 99%;
+  --card-foreground: 207 34% 20%;
+  --card-border: 194 25% 84%;
+  --border: 194 25% 84%;
+  --input: 195 22% 76%;
+  --primary: 201 65% 34%;
+  --primary-foreground: 190 45% 98%;
+  --secondary: 188 36% 87%;
+  --secondary-foreground: 207 36% 22%;
+  --muted: 190 28% 90%;
+  --muted-foreground: 202 20% 41%;
+  --accent: 174 45% 69%;
+  --accent-foreground: 207 34% 20%;
+  --destructive: 4 57% 45%;
+  --destructive-foreground: 0 0% 100%;
+  --popover: 195 42% 99%;
+  --popover-foreground: 207 34% 20%;
+  --popover-border: 194 25% 84%;
+  --ring: 190 64% 37%;
+  --chart-1: 190 64% 37%;
+  --chart-2: 201 65% 34%;
+  --chart-3: 174 45% 45%;
+  --chart-4: 212 48% 48%;
+  --chart-5: 166 42% 43%;
+  --sidebar: 191 42% 98%;
+  --sidebar-foreground: 207 34% 20%;
+  --sidebar-border: 194 25% 84%;
+  --sidebar-primary: 201 65% 34%;
+  --sidebar-primary-foreground: 190 45% 98%;
+  --sidebar-accent: 190 28% 90%;
+  --sidebar-accent-foreground: 207 34% 20%;
+  --sidebar-ring: 190 64% 37%;
+  min-height: 100dvh;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.palette-blue-teal .topbar {
+  background: hsl(191 42% 98% / 0.92);
+}
+
+.palette-blue-teal .brand-mark,
+.palette-blue-teal .primary-btn {
+  background: hsl(var(--primary));
+}
+
+.palette-blue-teal .primary-btn:hover {
+  background: hsl(201 66% 28%);
+}
+
+.palette-blue-teal .collection-dot {
+  background: hsl(174 45% 59%);
+}
+
+.palette-blue-teal .local-card {
+  background: hsl(187 43% 89%);
+  color: hsl(199 48% 25%);
+}
+
+.palette-blue-teal .local-card p {
+  color: hsl(198 32% 34%);
+}
+
+.palette-blue-teal .field label {
+  color: hsl(207 24% 34%);
+}
+
+.palette-blue-teal .control {
+  background: hsl(195 42% 99%);
+}
+
+.palette-blue-teal .control::placeholder {
+  color: hsl(201 14% 48%);
+}
+
+.palette-blue-teal .quiet-btn:hover {
+  background: hsl(190 28% 84%);
+}
+
+.palette-blue-teal .danger-btn {
+  background: hsl(6 54% 93%);
+  color: hsl(4 57% 38%);
+}
+
+.palette-blue-teal .danger-btn:hover,
+.palette-blue-teal .delete-tool:hover {
+  background: hsl(6 54% 88%);
+}
+
+.palette-blue-teal .item-row.selected {
+  border-color: hsl(190 49% 52%);
+  box-shadow: 0 0 0 2px hsl(190 49% 52% / 0.16);
+  background: hsl(195 42% 99%);
+}
+
+.palette-blue-teal .item-symbol,
+.palette-blue-teal .empty-mark {
+  background: hsl(187 43% 89%);
+}
+
+.palette-blue-teal .row-more {
+  color: hsl(202 16% 43%);
+}
+
+.palette-blue-teal .range-tabs {
+  background: hsl(190 26% 90%);
+}
+
+.palette-blue-teal .range-tabs button[aria-pressed="true"] {
+  color: hsl(201 65% 30%);
+}
+
+.palette-blue-teal .chart-grid {
+  stroke: hsl(194 22% 84%);
+}
+
+.palette-blue-teal .chart-label {
+  fill: hsl(202 20% 41%);
+}
+
+.palette-blue-teal .chart-bar {
+  stroke: hsl(174 45% 40%);
+}
+
+.palette-blue-teal .chart-dot,
+.palette-blue-teal .legend-mark {
+  fill: hsl(201 65% 31%);
+  background: hsl(201 65% 31%);
+}
+
+.palette-blue-teal .chart-dot {
+  stroke: hsl(195 42% 99%);
+}
+
+.palette-blue-teal .chart-tooltip {
+  fill: hsl(207 34% 20%);
+}
+
+.palette-blue-teal .empty-state {
+  border-color: hsl(194 25% 75%);
+  background: hsl(192 35% 96%);
+}
+
+.palette-blue-teal .footer-note {
+  color: hsl(202 17% 43%);
+}
+
+.palette-blue-teal .toast {
+  background: hsl(201 57% 27%);
+  color: hsl(190 45% 98%);
+}
+
+.palette-blue-teal .overlay {
+  background: hsl(207 34% 16% / 0.34);
+}
+
+.palette-blue-teal .entry-line strong {
+  color: hsl(201 65% 30%);
+}
+
+.palette-blue-teal .entry-line strong span {
+  color: hsl(202 20% 41%) !important;
+}
+
+.palette-blue-teal .history-foot .legend > span:nth-child(2) {
+  border-color: hsl(174 45% 40%) !important;
+}
+
+.palette-blue-teal .panel-title-row > svg {
+  color: hsl(174 45% 40%);
+}
+
+.palette-blue-teal [role="listbox"] {
+  background: hsl(195 42% 99%) !important;
+  border-color: hsl(194 25% 84%) !important;
+}
+
+.palette-blue-teal [role="option"] {
+  color: hsl(201 65% 30%) !important;
+}
+
+.palette-blue-teal [role="option"] span {
+  color: hsl(202 20% 41%) !important;
+}
